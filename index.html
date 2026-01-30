@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kusuma Durga Mamidisetti - Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --bg-color: #f4f6f8;
+            --text-color: #222;
+            --card-bg: #ffffff;
+            --heading-color: #0a66c2;
+            --border-color: #ddd;
+        }
+
+        body.dark {
+            --bg-color: #121212;
+            --text-color: #eaeaea;
+            --card-bg: #1f1f1f;
+            --heading-color: #4dabf7;
+            --border-color: #333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+            transition: 0.3s ease;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        /* Theme Toggle */
+        .toggle {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 10px;
+        }
+
+        .toggle button {
+            padding: 8px 14px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            background: var(--heading-color);
+            color: #fff;
+            font-size: 14px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 25px;
+            background: var(--card-bg);
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 14px;
+        }
+
+        header a {
+            color: var(--heading-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Section Card */
+        section {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 18px;
+        }
+
+        section h2 {
+            color: var(--heading-color);
+            margin-bottom: 10px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 5px;
+            font-size: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 22px;
+            }
+            section {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="toggle">
+        <button onclick="toggleTheme()">🌙 Toggle Theme</button>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <h1>KUSUMA DURGA MAMIDISETTI</h1>
+        <p>Danthupalli | +91-9989015909</p>
+        <p>
+            <a href="mailto:mkusumadurga441@gmail.com">mkusumadurga441@gmail.com</a> |
+            <a href="https://linkedin.com/in/mamidisettti-kusumadurga-829457325" target="_blank">LinkedIn Profile</a>
+        </p>
+    </header>
+
+    <!-- Objective -->
+    <section>
+        <h2>Objective</h2>
+        <p>
+            As a dedicated BCA graduate, I am eager to begin my career in a reputed and professionally
+            driven company. I am committed to continuous learning, career advancement, and contributing
+            with innovative techniques and strong efforts to drive success.
+        </p>
+    </section>
+
+    <!-- Academic Qualifications -->
+    <section>
+        <h2>Academic Qualifications</h2>
+        <ul>
+            <li>SSC in Oxford English School, Penugonda – 9.8 GPA (2020–2021)</li>
+            <li>Intermediate in Sri Chaitanya Junior College, Bhimavaram – 6.0 GPA (2021–2023)</li>
+            <li>Currently studying 3<sup>rd</sup> BCA in Sri Aditya Degree College, Bhimavaram (2023–2026)</li>
+        </ul>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>Teamwork</li>
+            <li>MS Office (Word, Excel, PowerPoint)</li>
+            <li>Positive Thinking</li>
+            <li>Time Management</li>
+        </ul>
+    </section>
+
+    <!-- Internship & Certification -->
+    <section>
+        <h2>Internship & Certification</h2>
+        <ul>
+            <li>
+                <strong>Community Survey Project:</strong>
+                Worked on plant growth, diseases affecting plants, solutions, and duration of plant growth.
+            </li>
+            <li><strong>Business Writing Certification:</strong> EDX</li>
+        </ul>
+    </section>
+
+    <!-- Achievements -->
+    <section>
+        <h2>Achievements</h2>
+        <ul>
+            <li>Participated in “RBI Quiz” organized by the Government</li>
+            <li>Received Certificate from “Skill India Contest”</li>
+            <li>Completed communication course by “Pearson MePro”</li>
+        </ul>
+    </section>
+
+</div>
+
+<script>
+    function toggleTheme() {
+        document.body.classList.toggle("dark");
+    }
+</script>
+
+</body>
+</html>
